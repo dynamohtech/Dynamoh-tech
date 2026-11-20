@@ -26,6 +26,17 @@ const groups = [
     ],
   },
   {
+    label: "Cloud & DevOps",
+    items: [
+      "Azure",
+      "Azure SQL",
+      "AWS (Lambda, SAM, DynamoDB)",
+      "Docker",
+      "Vercel",
+      "GitHub",
+    ],
+  },
+  {
     label: "Development",
     items: [
       "Python",
@@ -33,10 +44,6 @@ const groups = [
       "React",
       "Next.js",
       "REST APIs & webhooks",
-      "Docker",
-      "AWS (Lambda, SAM, DynamoDB)",
-      "Vercel",
-      "GitHub",
       "Claude Code",
     ],
   },

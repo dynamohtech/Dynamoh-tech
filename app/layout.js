@@ -26,11 +26,11 @@ const plexMono = IBM_Plex_Mono({
 // the site moves to a custom domain.
 const siteUrl = "https://dynamotech.vercel.app";
 
-const title = "Emmanuel Adegbaju | n8n AI Automation, Odoo ERP & Invoice Processing";
+const title = "Emmanuel Adegbaju | Systems & Automation Engineer · AI Agents, ERP & Azure";
 const description =
-  "Automation engineer and Odoo developer in Lagos. I build n8n workflows and AI agents that connect to Odoo, Dynamics 365, your CRM or Google Sheets and take manual work off your team, from invoice processing to lead qualification.";
+  "Systems and automation engineer in Lagos. I build n8n workflows, AI agents and cloud data pipelines that connect ERPs (Odoo, Dynamics 365), CRMs and databases and take manual work off your team, from invoice processing and reconciliation to lead qualification.";
 const shortDescription =
-  "n8n workflows, AI agents, invoice and document extraction, and Odoo customization that take manual work off your team.";
+  "n8n workflows, AI agents, cloud data pipelines and ERP integration that take manual work off your team.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

@@ -10,18 +10,20 @@ export default function About() {
 
         <div className="measure space-y-6 text-ink-soft text-lg leading-relaxed">
           <p>
-            I'm an automation engineer and Odoo developer based in Lagos.
+            I'm a systems and automation engineer based in Lagos.
             Most of my work starts with the same problem: a team doing by
             hand what a system should do for them. Typing invoices into an
             ERP. Copying leads from one app to another. Chasing updates
             across spreadsheets.
           </p>
           <p>
-            Day to day, I lead Odoo ERP customization and IT at{" "}
+            Day to day, I handle ERP customization, DevOps and Azure cloud
+            work, and build custom internal tools at{" "}
             <span className="text-ink">ARTEE Group</span>, the multi-brand
-            retail group behind SPAR supermarkets in Nigeria, where I'm also
-            building an invoice reconciliation platform for the finance
-            team. Since 2022 I've freelanced as{" "}
+            retail group behind SPAR supermarkets in Nigeria. That includes
+            an invoice reconciliation platform for the finance team and a
+            daily Azure SQL to on-prem sync that feeds payment
+            reconciliation across stores. Since 2022 I've freelanced as{" "}
             <span className="text-ink">Dynamohtech</span>, delivering 60+
             projects for international clients.
           </p>

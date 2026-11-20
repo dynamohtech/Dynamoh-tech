@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="grid gap-12 md:grid-cols-[1.3fr_0.9fr] md:gap-16 items-start">
         <div>
           <p className="text-accent-strong font-medium mb-5">
-            n8n AI Automation · AI Agents · Odoo ERP · Invoice Processing
+            Systems &amp; Automation · AI Agents · ERP Integration · Azure &amp; DevOps
           </p>
 
           <h1 className="font-display font-semibold text-ink text-[2.25rem] leading-[1.15] sm:text-5xl sm:leading-[1.12] md:text-[3.25rem] md:leading-[1.1] max-w-2xl">
@@ -18,9 +18,9 @@ export default function Hero() {
           </h1>
 
           <p className="measure mt-6 text-ink-soft text-lg leading-relaxed">
-            n8n automations and AI agents that connect to Odoo, Dynamics 365,
-            your CRM or Google Sheets, from invoice processing and document
-            extraction to lead qualification. If your team spends hours
+            n8n workflows, AI agents and cloud data pipelines that connect
+            ERPs (Odoo, Dynamics 365), CRMs and databases, from invoice
+            processing and reconciliation to lead qualification. If your team spends hours
             keying in invoices, moving data between systems or chasing leads
             by hand, that's the work I automate.
           </p>

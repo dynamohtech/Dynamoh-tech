@@ -1,13 +1,13 @@
 const roles = [
   {
     org: "ARTEE Group",
-    role: "Odoo developer · ERP & IT",
+    role: "Systems, DevOps & ERP engineer",
     meta: "Lagos, Nigeria · Current",
     points: [
       "Took over Odoo 19 Enterprise customization from a departing developer: Studio workflows, module changes and GitHub-based deployments on Odoo.sh.",
       "Leading the build of an invoice reconciliation platform for a finance team handling 10,000+ supplier invoices a month from 2,000+ vendors, matched against Odoo vendor bills for one subsidiary and Dynamics 365 goods receipts for another.",
       "Moved invoice extraction from an OCR stack (docTR, invoice2data, n8n, PostgreSQL) to vision-LLMs, and built the review front end in React 19 and Vite.",
-      "Automating a daily cloud-to-local SQL Server import and a payment reconciliation per store and tender type, with a dashboard and a morning email report for finance.",
+      "Took on DevOps and Azure cloud work alongside ERP: automated a daily Azure SQL to on-prem SQL Server sync, collated reports from multiple store servers into master tables, and built payment reconciliation per store and tender type with a morning email report for finance.",
       "Work with Dynamics 365 Finance & Operations data (retail payments, pricing) and keep building F&O skills module by module.",
       "Built a store price checker on AWS, plus a store-local version that reads prices from a local database instead of Dynamics 365 endpoints.",
       "On-site IT support for group locations, including warehouse operations.",
