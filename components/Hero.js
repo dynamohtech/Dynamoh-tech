@@ -1,9 +1,9 @@
 import TerminalCard from "./TerminalCard";
 
 const stats = [
-  { value: "60+", label: "client projects since 2022" },
-  { value: "2", label: "ERPs integrated: Odoo and Dynamics 365" },
-  { value: "700+", label: "automated tests in my ERP" },
+  { value: "60+", label: "client projects" },
+  { value: "2", label: "ERPs integrated" },
+  { value: "700+", label: "tests in my ERP" },
   { value: "2", label: "Android apps built" },
 ];
 
@@ -39,10 +39,8 @@ export default function Hero() {
             </h1>
 
             <p className="mt-6 max-w-xl text-ink-soft text-lg leading-relaxed">
-              Systems and automation engineer in Lagos. I connect Odoo, Dynamics
-              365, CRMs and databases with n8n workflows, AI agents and cloud data
-              pipelines, so your team stops keying in invoices, moving data by
-              hand and chasing leads.
+              Systems and automation engineer in Lagos, working with Odoo,
+              Dynamics 365, n8n and the cloud.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -97,9 +95,6 @@ export default function Hero() {
           ))}
         </dl>
 
-        <p className="mt-6 text-sm text-ink-faint">
-          Based in Lagos (UTC+1) · Working with UK, US, Canada and Australia time zones
-        </p>
       </div>
     </section>
   );

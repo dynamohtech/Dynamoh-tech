@@ -10,13 +10,8 @@ export default function Teaching() {
 
         <div className="card max-w-3xl p-6 md:p-10">
           <p className="text-ink-soft text-lg leading-relaxed">
-            I teach AI automation to people who've never written a line of
-            code. I designed and delivered a paid 7-phase AI automation
-            programme for secondary-school students in Ikorodu, Lagos, and
-            taught AI automation at a CAC-registered tech institute. Building
-            a curriculum is a different kind of rigor than shipping a
-            feature: every phase has to hold up for someone seeing the idea
-            for the first time.
+            I teach AI automation to beginners, including a 7-phase programme
+            for secondary-school students in Lagos.
           </p>
 
           <div className="mt-8">
@@ -26,16 +21,10 @@ export default function Teaching() {
               ))}
             </div>
             <p className="mt-3 text-sm text-ink-faint">
-              A complete 7-phase curriculum, slides and workbooks included.
+              7 phases, with slides and workbooks.
             </p>
           </div>
 
-          <p className="mt-8 text-ink-soft leading-relaxed">
-            <span className="text-ink">Shipworthy</span>{" "}
-            <span className="text-ink-faint">(in development)</span>: an
-            online course that teaches non-technical people to build web apps
-            with AI tools and no code.
-          </p>
         </div>
       </div>
     </section>

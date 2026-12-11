@@ -15,11 +15,11 @@ export default function CaseStudy({ number, title, org, status, summary, points 
       </div>
 
       <h3 className="mt-4 font-display font-semibold text-2xl md:text-3xl text-ink tracking-tight">{title}</h3>
-      <p className="mt-4 max-w-3xl text-ink-soft text-lg leading-relaxed">{summary}</p>
+      <p className="mt-3 max-w-3xl text-ink-soft text-lg leading-relaxed">{summary}</p>
 
       <div className={`mt-8 grid gap-8 ${media ? "lg:grid-cols-[1fr_1.1fr]" : "lg:grid-cols-[1.4fr_1fr]"}`}>
         <div>
-          <h4 className="text-xs font-mono uppercase tracking-[0.12em] text-ink-faint">What it does</h4>
+          <h4 className="text-xs font-mono uppercase tracking-[0.12em] text-ink-faint">Highlights</h4>
           <ul className="mt-4 space-y-3">
             {points.map((point) => (
               <li key={point} className="flex gap-3 text-ink-soft leading-relaxed">

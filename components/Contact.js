@@ -37,13 +37,10 @@ export default function Contact() {
           />
           <p className="eyebrow">Contact</p>
           <h2 className="mt-3 max-w-2xl font-display font-semibold text-3xl md:text-5xl text-ink tracking-tight">
-            Got a workflow you're tired of doing by hand?
+            Let's work together
           </h2>
           <p className="mt-5 max-w-2xl text-ink-soft text-lg leading-relaxed">
-            Invoices piling up, data stuck between systems, or leads waiting
-            on someone to review them? Message me directly. I read everything
-            myself. Based in Lagos (UTC+1), open to remote roles and contracts
-            across UK, US, Canada and Australia time zones.
+            Message me directly. Open to remote roles and contracts.
           </p>
 
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

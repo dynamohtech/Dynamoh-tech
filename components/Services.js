@@ -3,32 +3,32 @@ const services = [
   {
     name: "AI agents & n8n workflows",
     description:
-      "Workflows and AI agents that pull data in, decide with an LLM, and push results into the tools your team already uses, including lead scoring and Telegram bots with admin approval. On n8n Cloud or self-hosted n8n (Docker on a VPS), or Make and Zapier if that's what you run.",
-    stack: "n8n · Make · Zapier · OpenAI · Gemini · Groq · Telegram Bot API",
+      "Workflows and agents that move data and make decisions for your team.",
+    stack: "n8n · Make · Zapier · OpenAI · Gemini",
   },
   {
     name: "ERP integration & custom modules",
     description:
-      "Odoo customization (Studio, modules, reports) and Dynamics 365 Finance & Operations data work: connecting your ERP to other systems through APIs, OData, XML-RPC or n8n, and building the modules it doesn't have.",
-    stack: "Odoo 19 · Odoo.sh · Dynamics 365 F&O · Python · PostgreSQL",
+      "Odoo and Dynamics 365 customization, integrations and new modules.",
+    stack: "Odoo · Dynamics 365 · Python",
   },
   {
     name: "Invoice & document processing",
     description:
-      "Apps that read invoices, receipts and forms (PDFs, scans or photos) with an LLM, check them against your ERP, and send anything uncertain to a person to review instead of letting it through.",
-    stack: "Gemini · Azure OpenAI · OCR · review queues · Node.js · PostgreSQL",
+      "AI that reads invoices and forms and checks them against your ERP.",
+    stack: "Gemini · Azure OpenAI · Node.js",
   },
   {
     name: "Cloud data pipelines",
     description:
-      "Scheduled syncs between cloud and on-prem databases, reconciliation checks and morning email reports, on Azure or AWS.",
-    stack: "Azure SQL · SQL Server · AWS Lambda · DynamoDB · Docker",
+      "Scheduled syncs, reconciliation checks and daily reports on Azure or AWS.",
+    stack: "Azure SQL · SQL Server · AWS",
   },
   {
     name: "Web & mobile apps",
     description:
-      "Front ends for when a process needs its own screen: review queues, dashboards, client portals, internal tools, and offline-first Android apps. WordPress when a CMS is the better fit.",
-    stack: "Next.js · React · TypeScript · React Native · Capacitor · Supabase · Vercel",
+      "Dashboards, portals, internal tools and offline Android apps.",
+    stack: "Next.js · React · Capacitor",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function Services() {
       <div className="container-page">
         <SectionHeader
           eyebrow="Services"
-          title="What I can build for you"
+          title="What I do"
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -78,7 +78,7 @@ export default function Services() {
           >
             <span className="font-display font-semibold text-ink text-xl">Not sure which fits?</span>
             <span className="mt-3 text-ink-soft leading-relaxed">
-              Describe the process you want automated and I'll tell you how I'd approach it.
+              Tell me the problem and I'll suggest an approach.
             </span>
             <span className="mt-5 text-accent-strong font-medium">Start a project ↓</span>
           </a>
@@ -93,7 +93,6 @@ export default function Services() {
                   Step {index + 1}
                 </span>
                 <p className="mt-2 font-medium text-ink">{item.title}</p>
-                <p className="mt-1 text-sm text-ink-soft leading-relaxed">{item.body}</p>
               </li>
             ))}
           </ol>

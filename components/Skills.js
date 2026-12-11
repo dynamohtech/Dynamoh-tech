@@ -2,66 +2,19 @@ import SectionHeader from "./SectionHeader";
 const groups = [
   {
     label: "Automation & AI",
-    items: [
-      "n8n (cloud & self-hosted)",
-      "Make",
-      "Zapier",
-      "OpenAI",
-      "Gemini",
-      "Groq",
-      "Vision-LLMs",
-      "docTR / OCR",
-    ],
+    items: ["n8n", "Make", "Zapier", "OpenAI", "Gemini"],
   },
   {
     label: "ERP & data",
-    items: [
-      "Odoo 19 Enterprise",
-      "Odoo.sh",
-      "Dynamics 365 Finance & Operations",
-      "Microsoft SQL Server",
-      "PostgreSQL",
-      "Supabase",
-      "NocoDB",
-      "Google Sheets",
-    ],
+    items: ["Odoo", "Dynamics 365 F&O", "SQL Server", "PostgreSQL", "Supabase"],
   },
   {
     label: "Cloud & DevOps",
-    items: [
-      "Azure",
-      "Azure SQL",
-      "AWS (Lambda, SAM, DynamoDB)",
-      "Docker",
-      "Vercel",
-      "GitHub & GitHub Actions",
-    ],
+    items: ["Azure", "AWS", "Docker", "GitHub Actions", "Vercel"],
   },
   {
-    label: "Development",
-    items: [
-      "Python",
-      "Django & Django REST Framework",
-      "TypeScript",
-      "Node.js & Express",
-      "React",
-      "Next.js",
-      "React Native & Expo",
-      "Capacitor (Android)",
-      "Java (Android plugins)",
-      "REST APIs & webhooks",
-      "Claude Code",
-    ],
-  },
-  {
-    label: "Also",
-    items: [
-      "Telegram Bot API",
-      "WordPress & WooCommerce",
-      "Bubble",
-      "Mapbox",
-      "Solana & BNB Smart Chain",
-    ],
+    label: "Code",
+    items: ["Python", "Django", "TypeScript", "Node.js", "React", "Next.js", "React Native"],
   },
 ];
 
@@ -74,7 +27,7 @@ export default function Skills() {
           title="Tools I use every day"
         />
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {groups.map((group) => (
             <div key={group.label} className="card p-6">
               <h3 className="font-display font-semibold text-ink mb-4">{group.label}</h3>

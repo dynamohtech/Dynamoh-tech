@@ -10,48 +10,45 @@ export default function FeaturedWork() {
       <div className="container-page">
         <SectionHeader
           eyebrow="Featured work"
-          title="Three projects I'm proudest of"
-          intro="An ERP I'm building as a product, an invoice reconciliation app across two ERPs, and two offline-first Android apps."
+          title="Selected projects"
         />
 
         <div className="space-y-8">
           <CaseStudy
             number="01"
-            title="Dynamic ERP: an ERP for Nigerian businesses"
+            title="Dynamic ERP"
             org="My own product"
             status="In development"
-            summary="An ERP I'm building to sell to growing companies: low-cost to run like Odoo, safe to upgrade like Dynamics 365, with Nigerian payroll and tax built in. HR is the first module and the furthest along. Buyers will be able to tailor it and build on it without editing the core code."
+            summary="My own ERP for growing Nigerian businesses. HR is the first module."
             points={[
-              "HR module: staff records, fingerprint attendance, rostering, leave, payroll under the Nigeria Tax Act 2025, recruitment, onboarding, probation, performance reviews, training and discipline cases.",
-              "Built for many companies on one system, each with its own data and settings.",
-              "Access is scoped by role, store and region. Every change goes into an append-only audit log, and modules talk to each other through events.",
-              "A React Native staff app for clocking in, rosters, leave and payslips, which keeps working offline.",
-              "700+ automated tests run on every change.",
+              "HR, attendance, rostering, leave and Nigerian payroll",
+              "Many companies on one system, each with its own data",
+              "Staff mobile app that works offline",
+              "700+ automated tests",
             ]}
-            stack="Python · Django 5 · Django REST Framework · PostgreSQL 16 · Redis · Next.js · Expo / React Native · Docker · GitHub Actions"
+            stack="Django · PostgreSQL · Next.js · React Native · Docker"
             links={[{ label: "Build updates on LinkedIn", url: LINKEDIN_URL }]}
-            note="The code is private. I'm happy to walk through it on a call."
+            note="Private code. Happy to demo on a call."
           />
 
           <CaseStudy
             number="02"
-            title="AP invoice reconciliation across Dynamics 365 and Odoo"
-            org="Built for the finance team at ARTEE Group"
+            title="AP invoice reconciliation"
+            org="Built at ARTEE Group"
             status="Built · live demo"
-            summary="In a group where subsidiaries run different ERPs, most of the invoice work is checking. This app does the comparison and leaves the decision to people."
+            summary="Checks supplier invoices against Dynamics 365 and Odoo, and leaves the decision to people."
             points={[
-              "Staff upload an invoice and a PO number. The app finds the PO in Dynamics 365 or Odoo and pulls the vendor, store and order lines.",
-              "Gemini or Azure OpenAI reads the invoice. Unreadable scans are marked for a resend instead of guessed.",
-              "Lines are matched by product code, then description, with a tolerance per vendor. Each field is marked match, within tolerance or mismatch.",
-              "Reviewers and approvers work a queue with role-based access and an activity trail. The app never writes to either ERP and never triggers a payment.",
-              "Designed for 10,000+ invoices a month from 2,000+ vendors.",
+              "Finds the PO in either ERP from just a PO number",
+              "AI reads the invoice and flags every mismatch",
+              "Review and approval queue; never writes to the ERP",
+              "Built for 10,000+ invoices a month",
             ]}
-            stack="Node.js · Express · PostgreSQL · React 19 · Vite · Dynamics 365 F&O OData (Entra ID) · Odoo XML-RPC · Gemini / Azure OpenAI · Docker Compose"
+            stack="Node.js · PostgreSQL · React · D365 OData · Odoo · Gemini"
             links={[
               {
                 label: "Live demo",
                 url: "https://ap-invoice-reconciliation.vercel.app",
-                extra: "sign in as approver, password demo1234; fictional data",
+                extra: "login: approver / demo1234 (demo data)",
               },
               { label: "Code", url: "https://github.com/dynamohtech/ap-invoice-reconciliation" },
             ]}
@@ -64,27 +61,23 @@ export default function FeaturedWork() {
                 height={900}
                 className="w-full h-auto rounded-xl border border-line"
               />
-              <figcaption className="mt-2 text-xs text-ink-faint">
-                Invoice review screen from the demo (fictional data).
-              </figcaption>
             </figure>
             }
           />
 
           <CaseStudy
             number="03"
-            title="Budget and Shop Book: offline-first money apps"
+            title="Budget & Shop Book"
             org="My own product"
             status="Android apps in testing"
-            summary="A budgeting app for salary earners and small business owners, and Shop Book, its companion for shops. One code base runs as a web app and as two Android apps, and both work fully offline."
+            summary="Offline-first money apps for salary earners and shop owners: one code base, two Android apps."
             points={[
-              "Personal: monthly plans, bills and reminders, savings goals, debts, IOUs and ajo, reports, and a salary and tax helper for the 2026 rules.",
-              "Business: daily sales and expenses, cash-up, customers and suppliers on credit, invoices and receipts to send on WhatsApp, stock bought by the carton and sold by the piece, and profit-and-loss and VAT reports.",
-              "My own Android plugin, written in Java, can log spending from bank SMS alerts and notifications.",
-              "Data lives on the phone first, with optional sync.",
+              "Budgets, bills, savings, debts and ajo",
+              "Shop sales, stock, credit and VAT reports",
+              "Logs spending from bank SMS alerts (my own Java plugin)",
             ]}
-            stack="React 19 · TypeScript · Vite · Dexie (IndexedDB) · Capacitor 8 · Java (Android plugin) · Supabase · GitHub Actions"
-            note="The code is private. Not in the app stores yet."
+            stack="React · TypeScript · Capacitor · Java · Supabase"
+            note="Private code. In testing."
           />
         </div>
       </div>

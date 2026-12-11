@@ -3,28 +3,22 @@ const roles = [
   {
     org: "ARTEE Group",
     role: "Systems, DevOps & ERP engineer",
-    meta: "Lagos, Nigeria · Current",
+    meta: "Lagos · Current",
     points: [
-      "Took over Odoo 19 Enterprise customization from a departing developer: Studio workflows, module changes and GitHub-based deployments on Odoo.sh.",
-      "Built an AP invoice reconciliation app for a finance team handling 10,000+ supplier invoices a month from 2,000+ vendors: it finds the PO in Dynamics 365 or Odoo, reads the invoice with an LLM, matches line by line and sends mismatches to a review queue (Node.js, PostgreSQL, React 19).",
-      "Tried an OCR stack first (docTR, invoice2data, n8n) and moved to LLM extraction once real, blurry invoices proved too messy for it.",
-      "Took on DevOps and Azure cloud work alongside ERP: automated a daily Azure SQL to on-prem SQL Server sync, collated reports from multiple store servers into master tables, and built payment reconciliation per store and tender type with a morning email report for finance.",
-      "Work with Dynamics 365 Finance & Operations data (retail payments, pricing) and keep building F&O skills module by module.",
-      "Built a store price checker on AWS, plus a store-local version that reads prices from a local database instead of Dynamics 365 endpoints.",
-      "On-site IT support for group locations, including warehouse operations.",
+      "Odoo 19 customization and deployments on Odoo.sh",
+      "Built the AP invoice reconciliation app (Odoo + Dynamics 365)",
+      "Daily Azure SQL sync and store payment reconciliation",
+      "Store price checker on AWS",
     ],
   },
   {
-    org: "Dynamohtech (self-employed)",
-    role: "Freelance automation engineer & web developer",
+    org: "Dynamohtech (freelance)",
+    role: "Automation engineer & web developer",
     meta: "Remote · 2022 to present",
     points: [
-      "Delivered 60+ projects for international clients: n8n, Make and Zapier automations, Telegram bots, websites and web apps.",
-      "Building my own products: Dynamic ERP (Django, PostgreSQL, Next.js, React Native; 700+ automated tests) and the Budget and Shop Book apps (React, TypeScript, Capacitor; two Android apps).",
-      "Built a UK wellness travel website with an interactive Mapbox map on WordPress, now being rebuilt as a custom Next.js and Supabase platform for the same client.",
-      "Built my own tools: an AI lead-qualification system (n8n, Gemini, Groq, NocoDB, Telegram) and a Solana token risk scanner bot (Python, Helius).",
-      "Building a WordPress and WooCommerce fashion store for a clothing brand selling in Nigeria and Germany.",
-      "Built presale and staking websites for Web3 token projects on BNB Smart Chain and Solana.",
+      "60+ projects for international clients",
+      "n8n automations, Telegram bots, websites and web apps",
+      "Building Dynamic ERP and the Budget & Shop Book apps",
     ],
   },
 ];
@@ -35,7 +29,7 @@ export default function Experience() {
       <div className="container-page">
         <SectionHeader
           eyebrow="Experience"
-          title="Where I've worked"
+          title="Experience"
         />
 
         <ol className="relative space-y-8 border-l border-line pl-6 md:pl-10">
@@ -76,7 +70,7 @@ export default function Experience() {
                 <p className="font-mono text-xs text-ink-faint">Graduated 2023</p>
               </div>
               <p className="mt-1 text-sm text-accent-strong">
-                B.Eng., Mining Engineering · Second Class Upper (2:1)
+                B.Eng., Mining Engineering · 2:1
               </p>
             </article>
           </li>

@@ -8,15 +8,15 @@ const groups = [
     label: "At ARTEE Group",
     items: [
       {
-        name: "Daily payment reconciliation for SPAR stores",
+        name: "Daily payment reconciliation",
         status: "in progress",
-        body: "A daily import from the cloud SQL database to a local SQL Server, then a check of each store's payments per day and tender type against Dynamics 365. Results show on an on-prem dashboard, and a short email goes to finance each morning naming any store that is short and by how much.",
+        body: "Checks every store's daily payments and emails finance any shortfall.",
         stack: "SQL Server · Azure SQL · Dynamics 365",
       },
       {
         name: "In-store price checker",
         status: "live",
-        body: "Barcode price lookups from a Dynamics 365 pricing backend. I found a cold start that broke API Gateway's 29-second limit and fixed it with DynamoDB caching, then built a version that runs inside each store from a local database.",
+        body: "Barcode price lookups; fixed a timeout with DynamoDB caching.",
         stack: "React · AWS Lambda · AWS SAM · DynamoDB",
       },
     ],
@@ -27,18 +27,18 @@ const groups = [
       {
         name: "Wellness travel website",
         status: "live, rebuild in progress",
-        body: "Destination pages, trip listings and an interactive Mapbox map for a UK wellness travel company, on WordPress. Now rebuilding it in Next.js and Supabase with an admin dashboard for non-technical staff.",
+        body: "Travel site with an interactive map for a UK client.",
         stack: "WordPress · Mapbox · Next.js · Supabase",
       },
       {
         name: "Fashion e-commerce store",
         status: "in progress",
-        body: "A WooCommerce store for a women's clothing brand selling in Nigeria and Germany.",
+        body: "Online store for a clothing brand in Nigeria and Germany.",
         stack: "WordPress · WooCommerce",
       },
       {
         name: "Web3 presale and staking sites",
-        body: "Presale and staking websites for token projects on BNB Smart Chain and Solana, including the ShibaZK presale.",
+        body: "Token presale and staking sites, including ShibaZK.",
         stack: "BNB Smart Chain · Solana",
       },
     ],
@@ -48,23 +48,23 @@ const groups = [
     items: [
       {
         name: "AI lead qualification agent",
-        body: "n8n pulls leads in, Gemini and Groq score them, NocoDB and Postgres keep the history, and qualified leads arrive in Telegram.",
+        body: "Scores leads with AI and sends the good ones to Telegram.",
         stack: "n8n · Gemini · Groq · NocoDB · PostgreSQL",
       },
       {
         name: "E-commerce lead sourcing",
-        body: "Finds US and UK online stores with n8n and Serper and saves them to Google Sheets and Supabase.",
+        body: "Finds US and UK online stores as sales leads.",
         stack: "n8n · Serper · Supabase",
       },
       {
         name: "Solana token risk scanner",
-        body: "A Telegram bot that scans new Solana tokens through Helius, filters out low-liquidity and airdrop tokens, and gives each a risk score.",
+        body: "Telegram bot that scores new tokens for scam risk.",
         stack: "Python · Helius · Telegram Bot API",
       },
       {
         name: "Telegram community bot",
         status: "in progress",
-        body: "Members submit listings, an admin approves them in Telegram, and approved posts go to the channel automatically.",
+        body: "Listings approved by an admin, then posted automatically.",
         stack: "n8n · Telegram Bot API",
       },
     ],
@@ -84,8 +84,7 @@ export default function MoreWork() {
       <div className="container-page">
         <SectionHeader
           eyebrow="More work"
-          title="Other things I've built"
-          intro="Work for my employer, for clients, and automations I run myself."
+          title="More projects"
         />
 
         <div role="tablist" aria-label="Filter projects" className="mb-8 flex flex-wrap gap-2">

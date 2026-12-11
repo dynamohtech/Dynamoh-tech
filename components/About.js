@@ -13,7 +13,7 @@ export default function About() {
       <div className="container-page">
         <SectionHeader
           eyebrow="About"
-          title="A bit about me"
+          title="Hi, I'm Emmanuel"
         />
 
         <div className="grid gap-10 lg:grid-cols-[18rem_1fr] lg:gap-16 items-start">
@@ -35,31 +35,16 @@ export default function About() {
             </dl>
           </div>
 
-        <div className="max-w-2xl space-y-6 text-ink-soft text-lg leading-relaxed">
+        <div className="max-w-2xl space-y-5 text-ink-soft text-lg leading-relaxed">
           <p>
-            I'm a systems and automation engineer based in Lagos.
-            Most of my work starts with the same problem: a team doing by
-            hand what a system should do for them. Typing invoices into an
-            ERP. Copying leads from one app to another. Chasing updates
-            across spreadsheets.
+            I turn manual work into systems: invoices into ERPs, data between
+            apps, leads into follow-ups.
           </p>
           <p>
-            Day to day, I handle ERP customization, DevOps and Azure cloud
-            work, and build custom internal tools at{" "}
-            <span className="text-ink">ARTEE Group</span>, the multi-brand
-            retail group behind SPAR supermarkets in Nigeria. That includes
-            an invoice reconciliation platform for the finance team and a
-            daily Azure SQL to on-prem SQL Server sync that feeds payment
-            reconciliation across stores. Since 2022 I've freelanced as{" "}
-            <span className="text-ink">Dynamohtech</span>, delivering 60+
-            projects for international clients. In my own time I'm building
-            Dynamic ERP and the Budget and Shop Book apps.
-          </p>
-          <p>
-            I trained as an engineer (B.Eng., FUTA) and work like one: I map
-            your current process, agree with you what "done" looks like,
-            test against real edge cases, and hand over a system your team
-            can keep running.
+            By day I work on ERP, DevOps and Azure at{" "}
+            <span className="text-ink">ARTEE Group</span> (SPAR Nigeria). Since
+            2022 I've freelanced as <span className="text-ink">Dynamohtech</span>{" "}
+            for international clients.
           </p>
         </div>
         </div>

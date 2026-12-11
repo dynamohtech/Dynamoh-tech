@@ -2,9 +2,9 @@ import SectionHeader from "./SectionHeader";
 import ProjectForm from "./ProjectForm";
 
 const goodFit = [
-  "You process invoices, orders or forms by hand and want them flowing into your system automatically.",
-  "You run Odoo or Dynamics 365 and need customizations or integrations that hold up in daily use.",
-  "You're an agency that needs a dependable automation partner for client work.",
+  "You process invoices or forms by hand",
+  "You run Odoo or Dynamics 365 and need changes",
+  "You're an agency that needs an automation partner",
 ];
 
 export default function StartProject() {
@@ -14,17 +14,14 @@ export default function StartProject() {
       className="section border-t border-line">
       <div className="container-page">
         <SectionHeader
-          eyebrow="Start a project"
-          title="Tell me what you want automated"
+          eyebrow="Work with me"
+          title="Start a project"
         />
 
         <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-14 items-start">
         <div>
           <p className="text-ink-soft text-lg leading-relaxed">
-            Send me a short description of the process you want automated:
-            what comes in, what happens to it, and where it should end up.
-            I'll reply by email, usually within a day or two, with how I'd
-            approach it.
+            Describe the process. I'll reply within a day or two.
           </p>
 
           <div className="mt-8 card px-6 py-5">
