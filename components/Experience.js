@@ -5,8 +5,8 @@ const roles = [
     meta: "Lagos, Nigeria · Current",
     points: [
       "Took over Odoo 19 Enterprise customization from a departing developer: Studio workflows, module changes and GitHub-based deployments on Odoo.sh.",
-      "Leading the build of an invoice reconciliation platform for a finance team handling 10,000+ supplier invoices a month from 2,000+ vendors, matched against Odoo vendor bills for one subsidiary and Dynamics 365 goods receipts for another.",
-      "Moved invoice extraction from an OCR stack (docTR, invoice2data, n8n, PostgreSQL) to vision-LLMs, and built the review front end in React 19 and Vite.",
+      "Built an AP invoice reconciliation app for a finance team handling 10,000+ supplier invoices a month from 2,000+ vendors: it finds the PO in Dynamics 365 or Odoo, reads the invoice with an LLM, matches line by line and sends mismatches to a review queue (Node.js, PostgreSQL, React 19).",
+      "Tried an OCR stack first (docTR, invoice2data, n8n) and moved to LLM extraction once real, blurry invoices proved too messy for it.",
       "Took on DevOps and Azure cloud work alongside ERP: automated a daily Azure SQL to on-prem SQL Server sync, collated reports from multiple store servers into master tables, and built payment reconciliation per store and tender type with a morning email report for finance.",
       "Work with Dynamics 365 Finance & Operations data (retail payments, pricing) and keep building F&O skills module by module.",
       "Built a store price checker on AWS, plus a store-local version that reads prices from a local database instead of Dynamics 365 endpoints.",
@@ -19,6 +19,7 @@ const roles = [
     meta: "Remote · 2022 to present",
     points: [
       "Delivered 60+ projects for international clients: n8n, Make and Zapier automations, Telegram bots, websites and web apps.",
+      "Building my own products: Dynamic ERP (Django, PostgreSQL, Next.js, React Native; 700+ automated tests) and the Budget and Shop Book apps (React, TypeScript, Capacitor; two Android apps).",
       "Built a UK wellness travel website with an interactive Mapbox map on WordPress, now being rebuilt as a custom Next.js and Supabase platform for the same client.",
       "Built my own tools: an AI lead-qualification system (n8n, Gemini, Groq, NocoDB, Telegram) and a Solana token risk scanner bot (Python, Helius).",
       "Building a WordPress and WooCommerce fashion store for a clothing brand selling in Nigeria and Germany.",

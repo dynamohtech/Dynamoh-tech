@@ -18,11 +18,11 @@ export default function Hero() {
           </h1>
 
           <p className="measure mt-6 text-ink-soft text-lg leading-relaxed">
-            n8n workflows, AI agents and cloud data pipelines that connect
-            ERPs (Odoo, Dynamics 365), CRMs and databases, from invoice
-            processing and reconciliation to lead qualification. If your team spends hours
-            keying in invoices, moving data between systems or chasing leads
-            by hand, that's the work I automate.
+            I connect ERPs (Odoo, Dynamics 365), CRMs and databases with n8n
+            workflows, AI agents and cloud data pipelines, and I build the web
+            and mobile apps around them. If your team keys in invoices, moves
+            data between systems or chases leads by hand, that's the work I
+            automate.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -52,23 +52,15 @@ export default function Hero() {
             Open to remote roles and contracts · UK, US, Canada and Australia time zones
           </p>
 
-          <a
-            href="https://github.com/dynamohtech"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group mt-4 inline-flex max-w-xl items-start gap-3 rounded-sm border border-line px-4 py-3 text-sm text-ink-soft hover:border-accent transition-colors"
-          >
-            <span aria-hidden="true" className="relative mt-[0.35rem] flex h-2 w-2 shrink-0">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-            </span>
-            <span>
-              <span className="font-medium text-ink">Just shipped:</span>{" "}
-              two open-source compliance toolkits, cra-kit for the EU Cyber
-              Resilience Act and pqc-kit for post-quantum cryptography readiness.{" "}
-              <span className="text-accent-strong group-hover:underline">See them on GitHub →</span>
-            </span>
-          </a>
+          <p className="mt-4 max-w-xl rounded-sm border border-line px-4 py-3 text-sm text-ink-soft">
+            <span className="font-medium text-ink">Featured:</span>{" "}
+            Dynamic ERP, my own ERP product · AP invoice reconciliation across
+            Dynamics 365 and Odoo ·{" "}
+            Budget and Shop Book Android apps ·{" "}
+            <a href="#work" className="text-accent-strong hover:underline">
+              see the work below
+            </a>
+          </p>
         </div>
 
         <div className="md:pt-2">
@@ -79,9 +71,6 @@ export default function Hero() {
             />
             <TerminalCard />
           </div>
-          <p className="mt-3 text-xs text-ink-faint">
-            *Invoice reconciliation platform in development at ARTEE Group.
-          </p>
         </div>
       </div>
     </section>

@@ -2,7 +2,7 @@ import ProjectForm from "./ProjectForm";
 
 const goodFit = [
   "You process invoices, orders or forms by hand and want them flowing into your system automatically.",
-  "You run Odoo and need customizations or integrations that hold up in daily use.",
+  "You run Odoo or Dynamics 365 and need customizations or integrations that hold up in daily use.",
   "You're an agency that needs a dependable automation partner for client work.",
 ];
 

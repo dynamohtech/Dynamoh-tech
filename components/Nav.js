@@ -2,6 +2,8 @@ import Image from "next/image";
 
 const links = [
   { href: "#work", label: "Work" },
+  { href: "#open-source", label: "Open source" },
+  { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
   { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
@@ -27,7 +29,7 @@ export default function Nav() {
           </span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-8 text-[0.95rem] text-ink-soft">
+        <nav className="hidden lg:flex items-center gap-7 text-[0.95rem] text-ink-soft">
           {links.map((link) => (
             <a
               key={link.href}

@@ -1,26 +1,7 @@
-import PipelineDiagram from "./PipelineDiagram";
+import Image from "next/image";
 import CaseStudy from "./CaseStudy";
 
-const alsoBuilt = [
-  {
-    name: "Telegram community bot",
-    note: "in progress",
-    body: "Members submit listings, an admin approves them inside Telegram, and approved posts publish to the channel automatically.",
-  },
-  {
-    name: "Fashion e-commerce store",
-    note: "client project, in progress",
-    body: "A WordPress and WooCommerce store for a women's clothing brand selling in Nigeria and Germany, with custom branding, a logo and a hidden preview build the client reviews before launch.",
-  },
-  {
-    name: "E-commerce lead-sourcing pipeline",
-    body: "Finds US and UK online stores with n8n and Serper, and stores the leads in Google Sheets and Supabase.",
-  },
-  {
-    name: "Web3 presale and staking sites",
-    body: "Presale and staking websites for token projects on BNB Smart Chain and Solana, including the ShibaZK presale.",
-  },
-];
+const LINKEDIN_URL = "https://www.linkedin.com/in/emmanuel-adedamola-460245229";
 
 export default function FeaturedWork() {
   return (
@@ -33,205 +14,79 @@ export default function FeaturedWork() {
         </div>
 
         <div className="min-w-0">
-          <CaseStudy
-            title="cra-kit: EU Cyber Resilience Act compliance toolkit"
-            status="Open source · v0.1.0"
-            stack="Python 3.11+ · zero dependencies · CycloneDX 1.6 · OSV.dev · CISA KEV · GitHub Actions"
-            link="https://github.com/dynamohtech/cra-kit"
-            body={
-              <>
-                The EU Cyber Resilience Act puts vulnerability reporting duties
-                on anyone selling connected hardware or software in the EU from
-                11 September 2026, with full obligations from 11 December 2027
-                and fines up to €15M or 2.5% of global turnover. cra-kit is an
-                open-source command-line tool that gets a product team started:
-                it builds a CycloneDX SBOM from npm, Python, Rust and Go
-                lockfiles, checks every component against OSV.dev and CISA's
-                Known Exploited Vulnerabilities list (and can fail a CI build on
-                them), works out whether the CRA applies and which conformity
-                route the product needs, scores readiness against the 22 Annex I
-                requirements, and drafts the 24-hour, 72-hour and final reports
-                Article 14 requires. Tested on Linux, Windows and macOS, with a
-                weekly check against live vulnerability data.
-              </>
-            }
-          />
+          <p className="measure text-ink-soft text-lg leading-relaxed">
+            Three things I'm proudest of right now: an ERP I'm building as a
+            product, an invoice reconciliation app across two ERPs, and two
+            offline-first Android apps.
+          </p>
 
           <CaseStudy
-            title="pqc-kit: post-quantum cryptography inventory scanner"
-            status="Open source · v0.1.0"
-            stack="Python 3.11+ · zero dependencies · CycloneDX 1.6 CBOM · X.509 / PEM / DER parsing"
-            link="https://github.com/dynamohtech/pqc-kit"
-            body={
-              <>
-                Governments have set dates for moving off cryptography that
-                quantum computers will break: NIST's draft plan deprecates RSA-2048 after 2030,
-                NSA's CNSA 2.0 applies to new national-security acquisitions from
-                2027, and the US, UK and EU all target 2035. The first step is
-                knowing where cryptography is used. pqc-kit scans source code
-                (Python, Java, Kotlin, Go, JavaScript and TypeScript),
-                certificates, keys and keystores, exports a cryptography bill of
-                materials, and maps every finding to the NIST, US federal, CNSA
-                2.0, UK NCSC and EU deadlines. One pip install with nothing else
-                to set up, 205 offline tests, and a weekly check that parses 705
-                real post-quantum certificates from the IETF Hackathon.
-              </>
-            }
-          />
-
-          <CaseStudy
-            title="Budget and Shop Book: offline-first money apps"
-            status="Private beta"
-            stack="React 19 · TypeScript · Vite · Dexie (IndexedDB) · Capacitor · Supabase · Tailwind"
-            body={
-              <>
-                A budgeting app for salary earners and small business owners,
-                and Shop Book, its companion app for shops, both built to work
-                fully offline as a web app first and then on Android and iPhone
-                from the same code. On the personal side: monthly plans, bills
-                and subscriptions with reminders, goals and savings, debts,
-                IOUs and ajo, reports, a salary and tax helper for the 2026
-                rules, and a daily money thought. On the business side: today's
-                sales and expenses, a daily cash-up, customers and suppliers on
-                credit, invoices and receipts to send on WhatsApp, stock bought
-                by the carton and sold by the piece, checks that transfer and
-                POS money really arrived, and profit-and-loss and VAT reports.
-                Sync and logging by WhatsApp or Telegram chat are optional.
-              </>
-            }
-          />
-
-          <CaseStudy
-            title="AI invoice reconciliation across Odoo and Dynamics 365"
-            org="ARTEE Group"
+            title="Dynamic ERP: an ERP for Nigerian businesses"
+            org="My own product"
             status="In development"
-            stack="Vision-LLMs · docTR · n8n · PostgreSQL · React 19 · Vite"
-            body={
-              <>
-                The finance team handles 10,000+ supplier invoices a month
-                from 2,000+ vendors, many of them blurry scans, across two
-                ERPs: Odoo for the Butchery subsidiary and Dynamics 365 for
-                SPAR Nigeria. I'm building the pipeline that extracts each
-                invoice and matches it to the right record: the Odoo vendor
-                bill, or the D365 goods receipt, even when the uploader only
-                has a PO number and that PO maps to more than one GRN.
-                Extraction started on an OCR stack (docTR, invoice2data, n8n,
-                PostgreSQL) and moved to vision-LLMs once real invoices proved
-                messier than expected. A blur check catches bad scans and
-                asks for a resend, every match carries a confidence score,
-                and uncertain ones go to a review screen built in React 19
-                and Vite.
-              </>
-            }
+            summary="An ERP I'm building to sell to growing companies: low-cost to run like Odoo, safe to upgrade like Dynamics 365, with Nigerian payroll and tax built in. HR is the first module and the furthest along. Buyers will be able to tailor it and build on it without editing the core code."
+            points={[
+              "HR module: staff records, fingerprint attendance, rostering, leave, payroll under the Nigeria Tax Act 2025, recruitment, onboarding, probation, performance reviews, training and discipline cases.",
+              "Built for many companies on one system, each with its own data and settings.",
+              "Access is scoped by role, store and region. Every change goes into an append-only audit log, and modules talk to each other through events.",
+              "A React Native staff app for clocking in, rosters, leave and payslips, which keeps working offline.",
+              "700+ automated tests run on every change.",
+            ]}
+            stack="Python · Django 5 · Django REST Framework · PostgreSQL 16 · Redis · Next.js · Expo / React Native · Docker · GitHub Actions"
+            links={[{ label: "Build updates on LinkedIn", url: LINKEDIN_URL }]}
+            note="The code is private. I'm happy to walk through it on a call."
+          />
+
+          <CaseStudy
+            title="AP invoice reconciliation across Dynamics 365 and Odoo"
+            org="Built for the finance team at ARTEE Group"
+            status="Built · live demo"
+            summary="In a group where subsidiaries run different ERPs, most of the invoice work is checking. This app does the comparison and leaves the decision to people."
+            points={[
+              "Staff upload an invoice and a PO number. The app finds the PO in Dynamics 365 or Odoo and pulls the vendor, store and order lines.",
+              "Gemini or Azure OpenAI reads the invoice. Unreadable scans are marked for a resend instead of guessed.",
+              "Lines are matched by product code, then description, with a tolerance per vendor. Each field is marked match, within tolerance or mismatch.",
+              "Reviewers and approvers work a queue with role-based access and an activity trail. The app never writes to either ERP and never triggers a payment.",
+              "Designed for 10,000+ invoices a month from 2,000+ vendors.",
+            ]}
+            stack="Node.js · Express · PostgreSQL · React 19 · Vite · Dynamics 365 F&O OData (Entra ID) · Odoo XML-RPC · Gemini / Azure OpenAI · Docker Compose"
+            links={[
+              {
+                label: "Live demo",
+                url: "https://ap-invoice-reconciliation.vercel.app",
+                extra: "sign in as approver, password demo1234; fictional data",
+              },
+              { label: "Code", url: "https://github.com/dynamohtech/ap-invoice-reconciliation" },
+            ]}
           >
-            <PipelineDiagram />
+            <figure className="mt-6">
+              <Image
+                src="/work/invoice-review.png"
+                alt="Invoice review screen: the extracted invoice beside the Dynamics 365 receipt, with mismatched fields flagged"
+                width={1440}
+                height={900}
+                className="w-full h-auto rounded-sm border border-line"
+              />
+              <figcaption className="mt-2 text-xs text-ink-faint">
+                Invoice review screen from the demo (fictional data).
+              </figcaption>
+            </figure>
           </CaseStudy>
 
           <CaseStudy
-            title="Daily payment reconciliation for a retail chain"
-            org="ARTEE Group"
-            status="In development"
-            stack="Microsoft SQL Server · Dynamics 365 · on-prem dashboard · automated email reports"
-            body={
-              <>
-                Finance needed to know, every morning, whether each SPAR store's
-                takings in Dynamics 365 matched what the store systems recorded.
-                I automated a daily import from the cloud SQL database to a
-                local SQL Server, then built a reconciliation that compares
-                payments per day, per store and per tender type, with an exact
-                match required. Results show on a dashboard on the company's own
-                server, and a short report goes out by email each morning: did
-                the data sync, did reconciliation run, and which store is short
-                and by how much, so the right store server can be fixed the
-                same day instead of at month end.
-              </>
-            }
+            title="Budget and Shop Book: offline-first money apps"
+            org="My own product"
+            status="Android apps in testing"
+            summary="A budgeting app for salary earners and small business owners, and Shop Book, its companion for shops. One code base runs as a web app and as two Android apps, and both work fully offline."
+            points={[
+              "Personal: monthly plans, bills and reminders, savings goals, debts, IOUs and ajo, reports, and a salary and tax helper for the 2026 rules.",
+              "Business: daily sales and expenses, cash-up, customers and suppliers on credit, invoices and receipts to send on WhatsApp, stock bought by the carton and sold by the piece, and profit-and-loss and VAT reports.",
+              "My own Android plugin, written in Java, can log spending from bank SMS alerts and notifications.",
+              "Data lives on the phone first, with optional sync.",
+            ]}
+            stack="React 19 · TypeScript · Vite · Dexie (IndexedDB) · Capacitor 8 · Java (Android plugin) · Supabase · GitHub Actions"
+            note="The code is private. Not in the app stores yet."
           />
-
-          <CaseStudy
-            title="n8n AI agent for lead qualification"
-            status="Own build"
-            stack="n8n · Gemini · Groq · NocoDB · PostgreSQL · Telegram Bot API"
-            body={
-              <>
-                My own lead system: n8n pulls leads in, Gemini and Groq score
-                and qualify them, NocoDB and Postgres keep the history, and
-                qualified leads land in Telegram for follow-up. It was built
-                to replace manual lead review, and it's the same pattern I use
-                for clients who need leads scored and routed before a person
-                touches them.
-              </>
-            }
-          />
-
-          <CaseStudy
-            title="Wellness travel website with an interactive Mapbox map"
-            org="a UK wellness travel company"
-            status="Live · rebuild in progress"
-            stack="WordPress · Mapbox → Next.js · Tailwind · Supabase"
-            body={
-              <>
-                Destination pages, curated trip listings, a contact flow and
-                an interactive Mapbox map of wellness locations, delivered on
-                WordPress. The client came back for a custom rebuild in
-                Next.js, Tailwind and Supabase, with an admin dashboard so
-                non-technical staff can edit the site's content. I'm building
-                it now.
-              </>
-            }
-          />
-
-          <CaseStudy
-            title="In-store price checker on AWS"
-            org="ARTEE Group"
-            status="Live"
-            stack="React · Vite · AWS Lambda · AWS SAM · DynamoDB"
-            body={
-              <>
-                SPAR store staff and customers needed a fast way to check
-                current prices by barcode, pulled from a Dynamics 365 pricing
-                backend. During UAT, I traced a cold-start delay in the
-                pricing API that sometimes exceeded API Gateway's hard
-                29-second timeout, the kind of bug that looks fine in a demo
-                and fails in a real store. I re-architected around it with
-                DynamoDB caching rather than retrying harder, then built a
-                second version that runs locally in each store and reads
-                prices from a local database instead of calling Dynamics 365
-                endpoints at all.
-              </>
-            }
-          />
-
-          <CaseStudy
-            title="Solana token risk scanner (Telegram bot)"
-            status="Own build"
-            stack="Python · Helius · Telegram Bot API · Google Sheets · PythonAnywhere"
-            body={
-              <>
-                A Python Telegram bot that scans new Solana tokens through
-                Helius, filters out low-liquidity and airdrop tokens, and gives
-                each one a risk score so users can spot likely scams before
-                buying. It runs on PythonAnywhere and logs every scan to
-                Google Sheets.
-              </>
-            }
-          />
-
-          <div className="pt-10">
-            <h3 className="font-display font-medium text-lg text-ink mb-5">
-              Also built
-            </h3>
-            <ul className="space-y-4">
-              {alsoBuilt.map((item) => (
-                <li key={item.name} className="measure text-ink-soft leading-relaxed">
-                  <span className="text-ink">{item.name}</span>
-                  {item.note ? <span className="text-ink-faint"> ({item.note})</span> : null}
-                  {": "}
-                  {item.body}
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
       </div>
     </section>

@@ -1,33 +1,33 @@
 const services = [
   {
-    name: "n8n workflows & AI agents",
+    name: "AI agents & n8n workflows",
     description:
-      "Workflows and AI agents that pull data in, make decisions with an LLM, and push the results into the tools your team already uses. Built on n8n Cloud or self-hosted n8n (Docker on a VPS), or in Make and Zapier when that's what your team runs.",
-    stack: "n8n · Make · Zapier · OpenAI · Gemini · Groq",
+      "Workflows and AI agents that pull data in, decide with an LLM, and push results into the tools your team already uses, including lead scoring and Telegram bots with admin approval. On n8n Cloud or self-hosted n8n (Docker on a VPS), or Make and Zapier if that's what you run.",
+    stack: "n8n · Make · Zapier · OpenAI · Gemini · Groq · Telegram Bot API",
   },
   {
-    name: "Invoice & document data extraction",
+    name: "ERP integration & custom modules",
     description:
-      "Pipelines that read invoices, receipts and forms (PDFs, scans or photos) with OCR and vision AI, check the fields, and write them into Odoo, Dynamics 365, your CRM or Google Sheets. Low-confidence results go to a person for review instead of going in silently.",
-    stack: "Vision-LLMs · docTR · OCR · confidence scores · review queues",
+      "Odoo customization (Studio, modules, reports) and Dynamics 365 Finance & Operations data work: connecting your ERP to other systems through APIs, OData, XML-RPC or n8n, and building the modules it doesn't have.",
+    stack: "Odoo 19 · Odoo.sh · Dynamics 365 F&O · Python · PostgreSQL",
   },
   {
-    name: "Odoo customization & integration",
+    name: "Invoice & document processing",
     description:
-      "Studio workflows, fields, views and automated actions; module changes and bug fixes; reports and exports from the PostgreSQL database; and integrations with other systems through APIs, n8n or webhooks, including WhatsApp messaging for Odoo Community.",
-    stack: "Odoo 19 · Odoo.sh · Python · PostgreSQL",
+      "Apps that read invoices, receipts and forms (PDFs, scans or photos) with an LLM, check them against your ERP, and send anything uncertain to a person to review instead of letting it through.",
+    stack: "Gemini · Azure OpenAI · OCR · review queues · Node.js · PostgreSQL",
   },
   {
-    name: "Lead qualification & Telegram bots",
+    name: "Cloud data pipelines",
     description:
-      "Systems that score incoming leads and alert your team on Telegram, Slack or email, plus Telegram bots for communities and internal teams, with admin approval flows.",
-    stack: "n8n · Gemini · Groq · NocoDB · Telegram Bot API",
+      "Scheduled syncs between cloud and on-prem databases, reconciliation checks and morning email reports, on Azure or AWS.",
+    stack: "Azure SQL · SQL Server · AWS Lambda · DynamoDB · Docker",
   },
   {
-    name: "Web apps & dashboards",
+    name: "Web & mobile apps",
     description:
-      "Front ends for when a workflow needs its own screen: review queues, admin dashboards, client portals and internal tools. WordPress or Bubble when a CMS or no-code setup is the better fit.",
-    stack: "Next.js · React · TypeScript · Supabase · Vercel",
+      "Front ends for when a process needs its own screen: review queues, dashboards, client portals, internal tools, and offline-first Android apps. WordPress when a CMS is the better fit.",
+    stack: "Next.js · React · TypeScript · React Native · Capacitor · Supabase · Vercel",
   },
 ];
 

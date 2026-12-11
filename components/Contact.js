@@ -11,17 +11,17 @@ const channels = [
   },
   {
     label: "Telegram",
-    value: "@Dynamoh_24",
+    value: "https://t.me/Dynamoh_24",
     href: "https://t.me/Dynamoh_24",
   },
   {
     label: "LinkedIn",
-    value: "Connect on LinkedIn",
+    value: "https://www.linkedin.com/in/emmanuel-adedamola-460245229",
     href: "https://www.linkedin.com/in/emmanuel-adedamola-460245229",
   },
   {
     label: "GitHub",
-    value: "dynamohtech",
+    value: "https://github.com/dynamohtech",
     href: "https://github.com/dynamohtech",
   },
 ];
@@ -59,7 +59,7 @@ export default function Contact() {
                   className="flex items-center justify-between gap-4 rounded-sm border border-paper/25 px-5 py-4 hover:border-accent hover:bg-paper/5 transition-colors"
                 >
                   <span className="text-sm text-paper/55">{channel.label}</span>
-                  <span className="text-paper font-medium text-right break-words">
+                  <span className="text-paper font-medium text-right break-all">
                     {channel.value}
                   </span>
                 </a>

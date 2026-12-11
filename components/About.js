@@ -22,10 +22,11 @@ export default function About() {
             <span className="text-ink">ARTEE Group</span>, the multi-brand
             retail group behind SPAR supermarkets in Nigeria. That includes
             an invoice reconciliation platform for the finance team and a
-            daily Azure SQL to on-prem sync that feeds payment
+            daily Azure SQL to on-prem SQL Server sync that feeds payment
             reconciliation across stores. Since 2022 I've freelanced as{" "}
             <span className="text-ink">Dynamohtech</span>, delivering 60+
-            projects for international clients.
+            projects for international clients. In my own time I'm building
+            Dynamic ERP and the Budget and Shop Book apps.
           </p>
           <p>
             I trained as an engineer (B.Eng., FUTA) and work like one: I map

@@ -1,67 +1,55 @@
-"use client";
-
-import { useState } from "react";
-
-const statusColor = {
-  "In development": "bg-ink-faint",
-  Live: "bg-accent",
-  "Own build": "bg-ink-faint",
-  "Live · rebuild in progress": "bg-accent",
-  "Open source · v0.1.0": "bg-accent",
-  "Private beta": "bg-accent",
-};
-
-function StatusTag({ status }) {
-  return (
-    <span className="inline-flex items-center gap-2 text-sm text-ink-soft">
-      <span className={`h-1.5 w-1.5 rounded-full ${statusColor[status] || "bg-ink-faint"}`} />
-      {status}
-    </span>
-  );
-}
-
-export default function CaseStudy({ title, org, status, body, stack, link, linkLabel, children }) {
-  const [expanded, setExpanded] = useState(false);
-
+// One featured project. Links are always shown as full, visible URLs
+// (no "live demo" style link text hiding where a link goes).
+export default function CaseStudy({ title, org, status, summary, points = [], stack, links = [], note, children }) {
   return (
     <article className="py-10 border-b border-line last:border-b-0">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-1">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
         <h3 className="font-display font-medium text-xl text-ink">{title}</h3>
-        <StatusTag status={status} />
+        <span className="inline-flex items-center gap-2 text-sm text-ink-soft">
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          {status}
+        </span>
       </div>
 
-      {org && <p className="text-sm text-ink-faint mb-3">Built for {org}</p>}
+      {org && <p className="mt-1 text-sm text-ink-faint">{org}</p>}
 
-      <p
-        className={`measure text-ink-soft leading-relaxed ${org ? "" : "mt-3"} ${
-          expanded ? "" : "line-clamp-3"
-        }`}
-      >
-        {body}
-      </p>
+      <p className="measure mt-4 text-ink-soft leading-relaxed">{summary}</p>
 
-      <button
-        type="button"
-        onClick={() => setExpanded((prev) => !prev)}
-        className="mt-2 text-sm text-accent-strong hover:text-accent transition-colors"
-      >
-        {expanded ? "Show less" : "Read more"}
-      </button>
-
-      <p className="mt-4 font-mono text-xs text-ink-faint">{stack}</p>
-
-      {link && (
-        <a
-          href={link}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-block text-sm text-accent-strong hover:text-accent hover:underline transition-colors"
-        >
-          {linkLabel || "View on GitHub"} →
-        </a>
+      {points.length > 0 && (
+        <ul className="mt-5 space-y-2.5">
+          {points.map((point) => (
+            <li key={point} className="measure flex gap-3 text-ink-soft leading-relaxed">
+              <span aria-hidden="true" className="mt-[0.7rem] h-1 w-1 shrink-0 rounded-full bg-accent" />
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
       )}
 
-      {expanded && children}
+      <p className="mt-5 font-mono text-xs text-ink-faint leading-relaxed">{stack}</p>
+
+      {links.length > 0 && (
+        <ul className="mt-4 space-y-1.5 text-sm">
+          {links.map((link) => (
+            <li key={link.url} className="break-all">
+              <span className="text-ink-faint">{link.label}: </span>
+              <a
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent-strong hover:text-accent hover:underline"
+              >
+                {link.url}
+              </a>
+              {link.extra ? <span className="text-ink-faint"> ({link.extra})</span> : null}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {note && <p className="mt-3 text-sm text-ink-faint">{note}</p>}
+
+      {children}
     </article>
   );
 }

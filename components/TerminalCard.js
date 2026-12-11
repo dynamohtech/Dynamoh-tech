@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 
 const COMMAND = "whoami";
-const IDENTITY = "Emmanuel Adegbaju: n8n AI automation & Odoo engineer, Lagos (UTC+1)";
+const IDENTITY = "Emmanuel Adegbaju: systems & automation engineer, AI agents, ERP, Azure. Lagos (UTC+1)";
 
 const STATS = [
-  { label: "invoices/mo, reconciliation platform*", value: "10,000+" },
-  { label: "vendors in that pipeline", value: "2,000+" },
-  { label: "ERPs matched (Odoo + D365)", value: "2" },
+  { label: "invoices/mo the AP app is built for", value: "10,000+" },
+  { label: "ERPs integrated (Odoo + D365)", value: "2" },
+  { label: "automated tests in my ERP", value: "700+" },
+  { label: "Android apps built", value: "2" },
   { label: "client projects since 2022", value: "60+" },
 ];
 

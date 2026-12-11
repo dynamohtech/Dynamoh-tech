@@ -1,11 +1,12 @@
 # Emmanuel Adegbaju — Portfolio
 
 Next.js 16 (App Router, Turbopack) + Tailwind CSS v4. Single-page portfolio:
-Hero → About → Services → Featured Work → Experience → Skills → Teaching →
-Testimonials → Start a Project (form) → Contact.
+Hero → Featured work (Dynamic ERP, AP invoice reconciliation, Budget and
+Shop Book) → Open source → More work → About → Services → Experience →
+Skills → Testimonials → Teaching → Start a Project (form) → Contact.
 
-Content follows the Upwork profile rebuild (Sep 2026): n8n AI automation
-and AI agents first, then invoice/document extraction and Odoo.
+Strongest, checkable work comes first. Every link on the site is shown as
+its full URL, never hidden behind text like "live demo".
 
 Live at https://dynamotech.vercel.app (Vercel project `dynamotech`, which
 deploys every push to `main` of this repo).
@@ -83,8 +84,8 @@ changing them.
       Update it if you move to a custom domain.
 - [ ] **"10,000+ invoices a month" and "2,000+ vendors"**: in
       `components/TerminalCard.js`, `components/FeaturedWork.js` and
-      `components/Experience.js`, marked as in development. Update the
-      tense once the pipeline is live.
+      `components/Experience.js`, described as what the AP app is built
+      for. The public demo runs on fictional data.
 - [ ] **Confirm with ARTEE** what you may reference publicly about the
       invoice-reconciliation platform and the price checker.
 - [ ] **Travel website case study**: written without the client's name or
@@ -105,9 +106,8 @@ reconciliation and ledgers — rather than a generic SaaS template:
   Plex Mono for the numeric "ledger" callouts. Loaded via `next/font/google`
   in `app/layout.js` — this needs internet access to Google Fonts at build
   time, which Vercel has by default.
-- **The pipeline diagram** in the invoice-reconciliation case study
-  (`components/PipelineDiagram.js`) is a redacted, simplified architecture
-  view — intentionally generic enough to not expose anything proprietary.
+- **The invoice screenshot** (`public/work/invoice-review.png`) comes from
+  the public ap-invoice-reconciliation repo and shows fictional data only.
 - **The project form** (`components/ProjectForm.js` + `app/actions.js`)
   uses a Next.js Server Action rather than a client-side fetch call — it
   works even before JavaScript finishes loading, and the email-sending
@@ -115,7 +115,7 @@ reconciliation and ledgers — rather than a generic SaaS template:
 
 ## Notes on the case studies
 
-The invoice-reconciliation and price-checker write-ups credit ARTEE Group
-("Built for ARTEE Group") without calling it a client engagement: it's
-your employer, not a contractor relationship. The lead-qualification
-agent and the Solana scanner are labeled "Own build".
+The invoice-reconciliation, payment reconciliation and price-checker
+write-ups credit ARTEE Group without calling it a client engagement: it's
+your employer, not a contractor relationship. Dynamic ERP and the Budget
+and Shop Book apps are labeled "My own product" and their code is private.
