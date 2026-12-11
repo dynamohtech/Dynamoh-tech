@@ -1,14 +1,14 @@
+import SectionHeader from "./SectionHeader";
 export default function Teaching() {
   return (
-    <section id="teaching" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Teaching
-          </h2>
-        </div>
+    <section id="teaching" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Teaching"
+          title="I also teach"
+        />
 
-        <div className="max-w-2xl">
+        <div className="card max-w-3xl p-6 md:p-10">
           <p className="text-ink-soft text-lg leading-relaxed">
             I teach AI automation to people who've never written a line of
             code. I designed and delivered a paid 7-phase AI automation

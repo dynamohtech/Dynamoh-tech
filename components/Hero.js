@@ -1,77 +1,105 @@
 import TerminalCard from "./TerminalCard";
 
+const stats = [
+  { value: "60+", label: "client projects since 2022" },
+  { value: "2", label: "ERPs integrated: Odoo and Dynamics 365" },
+  { value: "700+", label: "automated tests in my ERP" },
+  { value: "2", label: "Android apps built" },
+];
+
+const jumps = [
+  { href: "#work", label: "Dynamic ERP" },
+  { href: "#work", label: "Invoice reconciliation" },
+  { href: "#work", label: "Budget & Shop Book" },
+  { href: "#open-source", label: "Open source" },
+];
+
 export default function Hero() {
   return (
-    <section id="top" className="container-page pt-16 pb-20 md:pt-24 md:pb-28">
-      <div className="grid gap-12 md:grid-cols-[1.3fr_0.9fr] md:gap-16 items-start">
-        <div>
-          <p className="text-accent-strong font-medium mb-5">
-            Systems &amp; Automation · AI Agents · ERP Integration · Azure &amp; DevOps
-          </p>
+    <section id="top" className="relative pt-28 pb-16 md:pt-36 md:pb-24">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,black,transparent)]"
+      />
 
-          <h1 className="font-display font-semibold text-ink text-[2.25rem] leading-[1.15] sm:text-5xl sm:leading-[1.12] md:text-[3.25rem] md:leading-[1.1] max-w-2xl">
-            I build{" "}
-            <span className="bg-gradient-to-r from-accent to-[#7dd3fc] bg-clip-text text-transparent">
-              AI agents and workflows
-            </span>{" "}
-            that take manual work off your team.
-          </h1>
+      <div className="container-page">
+        <div className="grid gap-12 lg:grid-cols-[1.25fr_0.9fr] lg:gap-16 items-center">
+          <div>
+            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/60 px-3 py-1 text-xs text-ink-soft">
+              <span className="relative flex h-2 w-2" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+              </span>
+              Open to remote roles and contracts
+            </p>
 
-          <p className="measure mt-6 text-ink-soft text-lg leading-relaxed">
-            I connect ERPs (Odoo, Dynamics 365), CRMs and databases with n8n
-            workflows, AI agents and cloud data pipelines, and I build the web
-            and mobile apps around them. If your team keys in invoices, moves
-            data between systems or chases leads by hand, that's the work I
-            automate.
-          </p>
+            <h1 className="mt-6 font-display font-semibold text-ink tracking-tight text-[2.4rem] leading-[1.1] sm:text-5xl md:text-6xl md:leading-[1.05]">
+              I build <span className="text-gradient">AI agents, ERP integrations</span> and the apps
+              around them.
+            </h1>
 
-          <div className="mt-9 flex flex-wrap items-center gap-4">
-            <a
-              href="#start-a-project"
-              className="inline-flex items-center rounded-sm bg-ink px-5 py-3 text-[0.95rem] font-medium text-paper hover:bg-accent-strong transition-colors"
-            >
-              Start a project
-            </a>
-            <a
-              href="https://wa.me/2349012230263"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center rounded-sm border border-ink px-5 py-3 text-[0.95rem] font-medium text-ink hover:border-accent hover:text-accent-strong transition-colors"
-            >
-              Message on WhatsApp
-            </a>
-            <a
-              href="#work"
-              className="inline-flex items-center px-2 py-3 text-[0.95rem] font-medium text-ink-soft hover:text-ink transition-colors"
-            >
-              See the work
-            </a>
+            <p className="mt-6 max-w-xl text-ink-soft text-lg leading-relaxed">
+              Systems and automation engineer in Lagos. I connect Odoo, Dynamics
+              365, CRMs and databases with n8n workflows, AI agents and cloud data
+              pipelines, so your team stops keying in invoices, moving data by
+              hand and chasing leads.
+            </p>
+
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#work" className="btn-primary">
+                See my work
+              </a>
+              <a href="#start-a-project" className="btn-secondary">
+                Start a project
+              </a>
+              <a
+                href="https://wa.me/2349012230263"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+              >
+                WhatsApp
+              </a>
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center gap-2 text-sm">
+              <span className="text-ink-faint mr-1">Jump to:</span>
+              {jumps.map((jump) => (
+                <a
+                  key={jump.label}
+                  href={jump.href}
+                  className="pill hover:border-accent hover:text-ink transition-colors"
+                >
+                  {jump.label}
+                </a>
+              ))}
+            </div>
           </div>
 
-          <p className="mt-6 text-sm text-ink-faint">
-            Open to remote roles and contracts · UK, US, Canada and Australia time zones
-          </p>
-
-          <p className="mt-4 max-w-xl rounded-sm border border-line px-4 py-3 text-sm text-ink-soft">
-            <span className="font-medium text-ink">Featured:</span>{" "}
-            Dynamic ERP, my own ERP product · AP invoice reconciliation across
-            Dynamics 365 and Odoo ·{" "}
-            Budget and Shop Book Android apps ·{" "}
-            <a href="#work" className="text-accent-strong hover:underline">
-              see the work below
-            </a>
-          </p>
-        </div>
-
-        <div className="md:pt-2">
-          <div className="relative overflow-hidden">
+          <div className="relative">
             <div
               aria-hidden="true"
-              className="absolute -inset-8 bg-gradient-to-br from-accent/25 via-[#7dd3fc]/10 to-transparent blur-3xl -z-10"
+              className="absolute -inset-10 -z-10 bg-gradient-to-br from-accent/25 via-[#7dd3fc]/10 to-transparent blur-3xl"
             />
             <TerminalCard />
           </div>
         </div>
+
+        <dl className="mt-16 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {stats.map((stat) => (
+            <div key={stat.label} className="card px-5 py-5">
+              <dt className="sr-only">{stat.label}</dt>
+              <dd>
+                <span className="block font-display text-3xl font-semibold text-ink">{stat.value}</span>
+                <span className="mt-1 block text-sm text-ink-soft leading-snug">{stat.label}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
+
+        <p className="mt-6 text-sm text-ink-faint">
+          Based in Lagos (UTC+1) · Working with UK, US, Canada and Australia time zones
+        </p>
       </div>
     </section>
   );

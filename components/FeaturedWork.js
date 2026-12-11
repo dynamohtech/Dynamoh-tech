@@ -1,26 +1,22 @@
 import Image from "next/image";
 import CaseStudy from "./CaseStudy";
+import SectionHeader from "./SectionHeader";
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/emmanuel-adedamola-460245229";
 
 export default function FeaturedWork() {
   return (
-    <section id="work" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Featured work
-          </h2>
-        </div>
+    <section id="work" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Featured work"
+          title="Three projects I'm proudest of"
+          intro="An ERP I'm building as a product, an invoice reconciliation app across two ERPs, and two offline-first Android apps."
+        />
 
-        <div className="min-w-0">
-          <p className="measure text-ink-soft text-lg leading-relaxed">
-            Three things I'm proudest of right now: an ERP I'm building as a
-            product, an invoice reconciliation app across two ERPs, and two
-            offline-first Android apps.
-          </p>
-
+        <div className="space-y-8">
           <CaseStudy
+            number="01"
             title="Dynamic ERP: an ERP for Nigerian businesses"
             org="My own product"
             status="In development"
@@ -38,6 +34,7 @@ export default function FeaturedWork() {
           />
 
           <CaseStudy
+            number="02"
             title="AP invoice reconciliation across Dynamics 365 and Odoo"
             org="Built for the finance team at ARTEE Group"
             status="Built · live demo"
@@ -58,22 +55,24 @@ export default function FeaturedWork() {
               },
               { label: "Code", url: "https://github.com/dynamohtech/ap-invoice-reconciliation" },
             ]}
-          >
-            <figure className="mt-6">
+            media={
+              <figure>
               <Image
                 src="/work/invoice-review.png"
                 alt="Invoice review screen: the extracted invoice beside the Dynamics 365 receipt, with mismatched fields flagged"
                 width={1440}
                 height={900}
-                className="w-full h-auto rounded-sm border border-line"
+                className="w-full h-auto rounded-xl border border-line"
               />
               <figcaption className="mt-2 text-xs text-ink-faint">
                 Invoice review screen from the demo (fictional data).
               </figcaption>
             </figure>
-          </CaseStudy>
+            }
+          />
 
           <CaseStudy
+            number="03"
             title="Budget and Shop Book: offline-first money apps"
             org="My own product"
             status="Android apps in testing"

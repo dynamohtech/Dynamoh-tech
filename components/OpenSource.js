@@ -1,3 +1,4 @@
+import SectionHeader from "./SectionHeader";
 const projects = [
   {
     name: "cra-kit",
@@ -17,18 +18,18 @@ const projects = [
 
 export default function OpenSource() {
   return (
-    <section id="open-source" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Open source
-          </h2>
-        </div>
+    <section id="open-source" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Open source"
+          title="Tools anyone can use"
+          intro="Two free command-line tools for security and compliance work, published on GitHub."
+        />
 
         <div className="min-w-0 grid gap-6 lg:grid-cols-2">
           {projects.map((project) => (
-            <article key={project.name} className="rounded-sm border border-line bg-surface/50 p-6">
-              <h3 className="font-display font-medium text-lg text-ink">{project.name}</h3>
+            <article key={project.name} className="card card-hover p-6 md:p-8">
+              <h3 className="font-display font-semibold text-xl text-ink">{project.name}</h3>
               <p className="text-sm text-accent-strong">{project.what}</p>
               <p className="mt-3 text-ink-soft leading-relaxed">{project.body}</p>
               <p className="mt-4 font-mono text-xs text-ink-faint leading-relaxed">{project.stack}</p>

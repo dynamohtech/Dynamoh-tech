@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import SectionHeader from "./SectionHeader";
 
 // Real Fiverr reviews, pulled from Emmanuel's screenshots.
 // Add more objects here as more come in — the carousel just grows.
@@ -64,13 +65,9 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Testimonials
-          </h2>
-        </div>
+    <section id="testimonials" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader eyebrow="Testimonials" title="What clients say" />
 
         {/* min-w-0 stops the scrolling track from stretching the grid
             column (and the whole page) wider than the screen on mobile. */}
@@ -82,7 +79,7 @@ export default function Testimonials() {
                 type="button"
                 onClick={() => scrollByCard(-1)}
                 aria-label="Previous testimonial"
-                className="h-9 w-9 flex items-center justify-center rounded-sm border border-line text-ink-soft hover:border-accent hover:text-accent-strong transition-colors"
+                className="h-10 w-10 flex items-center justify-center rounded-full border border-line text-ink-soft hover:border-accent hover:text-accent-strong transition-colors"
               >
                 ‹
               </button>
@@ -90,7 +87,7 @@ export default function Testimonials() {
                 type="button"
                 onClick={() => scrollByCard(1)}
                 aria-label="Next testimonial"
-                className="h-9 w-9 flex items-center justify-center rounded-sm border border-line text-ink-soft hover:border-accent hover:text-accent-strong transition-colors"
+                className="h-10 w-10 flex items-center justify-center rounded-full border border-line text-ink-soft hover:border-accent hover:text-accent-strong transition-colors"
               >
                 ›
               </button>
@@ -108,7 +105,7 @@ export default function Testimonials() {
               <div
                 key={t.name}
                 data-card
-                className="snap-start shrink-0 w-[85%] sm:w-[60%] md:w-[48%] rounded-sm border border-line bg-surface/60 p-6 flex flex-col justify-between"
+                className="card snap-start shrink-0 w-[85%] sm:w-[60%] md:w-[48%] lg:w-[32%] p-6 flex flex-col justify-between"
               >
                 <div>
                   <Stars count={t.rating} />

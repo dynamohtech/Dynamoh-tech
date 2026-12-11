@@ -1,3 +1,4 @@
+import SectionHeader from "./SectionHeader";
 const services = [
   {
     name: "AI agents & n8n workflows",
@@ -52,54 +53,50 @@ const principles = [
 
 export default function Services() {
   return (
-    <section id="services" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Services
-          </h2>
+    <section id="services" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Services"
+          title="What I can build for you"
+        />
+
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {services.map((service, index) => (
+            <div key={service.name} className="card card-hover flex flex-col p-6">
+              <span className="font-mono text-sm text-accent-strong">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <h3 className="mt-3 font-display font-semibold text-ink text-xl">{service.name}</h3>
+              <p className="mt-3 flex-1 text-ink-soft leading-relaxed">{service.description}</p>
+              <p className="mt-5 font-mono text-xs text-ink-faint leading-relaxed">{service.stack}</p>
+            </div>
+          ))}
+
+          <a
+            href="#start-a-project"
+            className="card card-hover flex flex-col justify-between p-6 bg-accent-soft"
+          >
+            <span className="font-display font-semibold text-ink text-xl">Not sure which fits?</span>
+            <span className="mt-3 text-ink-soft leading-relaxed">
+              Describe the process you want automated and I'll tell you how I'd approach it.
+            </span>
+            <span className="mt-5 text-accent-strong font-medium">Start a project ↓</span>
+          </a>
         </div>
 
-        <div className="min-w-0">
-          <div className="divide-y divide-line border-y border-line">
-            {services.map((service) => (
-              <div
-                key={service.name}
-                className="py-7 grid sm:grid-cols-[minmax(0,15rem)_1fr] gap-2 sm:gap-8 -mx-4 px-4 rounded-sm hover:bg-surface/50 transition-colors"
-              >
-                <h3 className="font-display font-medium text-ink text-lg">
-                  {service.name}
-                </h3>
-                <div>
-                  <p className="measure text-ink-soft leading-relaxed">
-                    {service.description}
-                  </p>
-                  <p className="mt-3 font-mono text-xs text-ink-faint">
-                    {service.stack}
-                  </p>
-                </div>
-              </div>
+        <div className="mt-16">
+          <h3 className="font-display font-semibold text-xl text-ink mb-6">How I work</h3>
+          <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {principles.map((item, index) => (
+              <li key={item.title} className="card p-5">
+                <span className="font-mono text-sm text-accent-strong">
+                  Step {index + 1}
+                </span>
+                <p className="mt-2 font-medium text-ink">{item.title}</p>
+                <p className="mt-1 text-sm text-ink-soft leading-relaxed">{item.body}</p>
+              </li>
             ))}
-          </div>
-
-          <div className="mt-14">
-            <h3 className="font-display font-medium text-lg text-ink mb-6">
-              How I work
-            </h3>
-            <ol className="grid sm:grid-cols-2 gap-x-10 gap-y-7">
-              {principles.map((item, index) => (
-                <li key={item.title} className="flex gap-4">
-                  <span className="font-mono text-sm text-accent-strong pt-0.5">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <p className="font-medium text-ink">{item.title}</p>
-                    <p className="mt-1 text-ink-soft leading-relaxed">{item.body}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
+          </ol>
         </div>
       </div>
     </section>

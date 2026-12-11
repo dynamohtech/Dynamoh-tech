@@ -1,3 +1,4 @@
+import SectionHeader from "./SectionHeader";
 const groups = [
   {
     label: "Automation & AI",
@@ -66,23 +67,22 @@ const groups = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Skills &amp; stack
-          </h2>
-        </div>
+    <section id="skills" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Skills"
+          title="Tools I use every day"
+        />
 
-        <div className="space-y-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {groups.map((group) => (
-            <div key={group.label}>
-              <h3 className="text-sm text-ink-faint mb-3">{group.label}</h3>
+            <div key={group.label} className="card p-6">
+              <h3 className="font-display font-semibold text-ink mb-4">{group.label}</h3>
               <div className="flex flex-wrap gap-2">
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-sm border border-line px-3 py-1.5 text-sm text-ink-soft hover:border-accent hover:text-ink hover:-translate-y-0.5 transition-all cursor-default"
+                    className="pill hover:border-accent hover:text-ink transition-colors cursor-default"
                   >
                     {item}
                   </span>

@@ -45,7 +45,7 @@ export default function TerminalCard() {
   }, []);
 
   return (
-    <div className="rounded-sm overflow-hidden border border-ink/15 bg-[#10151f] font-mono text-sm shadow-sm">
+    <div className="rounded-2xl overflow-hidden border border-line bg-[#10151f] font-mono text-sm shadow-2xl shadow-black/40">
       <div className="flex items-center gap-1.5 px-4 py-3 bg-[#1b2231]">
         <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f56]" />
         <span className="h-2.5 w-2.5 rounded-full bg-[#ffbd2e]" />

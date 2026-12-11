@@ -1,3 +1,4 @@
+import SectionHeader from "./SectionHeader";
 import ProjectForm from "./ProjectForm";
 
 const goodFit = [
@@ -10,16 +11,15 @@ export default function StartProject() {
   return (
     <section
       id="start-a-project"
-      className="container-page py-20 md:py-28 border-t border-line"
-    >
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            Start a project
-          </h2>
-        </div>
+      className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="Start a project"
+          title="Tell me what you want automated"
+        />
 
-        <div className="max-w-2xl">
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-14 items-start">
+        <div>
           <p className="text-ink-soft text-lg leading-relaxed">
             Send me a short description of the process you want automated:
             what comes in, what happens to it, and where it should end up.
@@ -27,7 +27,7 @@ export default function StartProject() {
             approach it.
           </p>
 
-          <div className="mt-8 mb-10 rounded-sm border border-line bg-surface/60 px-6 py-5">
+          <div className="mt-8 card px-6 py-5">
             <p className="text-sm text-ink-faint mb-3">A good fit if</p>
             <ul className="space-y-2.5">
               {goodFit.map((item) => (
@@ -38,8 +38,11 @@ export default function StartProject() {
               ))}
             </ul>
           </div>
+        </div>
 
-          <ProjectForm />
+          <div className="card p-6 md:p-8">
+            <ProjectForm />
+          </div>
         </div>
       </div>
     </section>

@@ -12,6 +12,7 @@ import Teaching from "@/components/Teaching";
 import StartProject from "@/components/StartProject";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import BackToTop from "@/components/BackToTop";
 
 // Order: strongest, checkable work first, then who I am and what I offer,
 // then proof from clients, then ways to get in touch.
@@ -36,6 +37,7 @@ export default function Home() {
         <Contact />
         <Footer />
       </div>
+      <BackToTop />
     </>
   );
 }

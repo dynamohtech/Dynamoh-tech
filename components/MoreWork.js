@@ -1,3 +1,8 @@
+"use client";
+
+import { useState } from "react";
+import SectionHeader from "./SectionHeader";
+
 const groups = [
   {
     label: "At ARTEE Group",
@@ -66,35 +71,51 @@ const groups = [
   },
 ];
 
+const tabs = ["All", ...groups.map((group) => group.label)];
+
 export default function MoreWork() {
+  const [tab, setTab] = useState("All");
+  const items = groups
+    .filter((group) => tab === "All" || group.label === tab)
+    .flatMap((group) => group.items.map((item) => ({ ...item, group: group.label })));
+
   return (
-    <section id="more-work" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            More work
-          </h2>
+    <section id="more-work" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="More work"
+          title="Other things I've built"
+          intro="Work for my employer, for clients, and automations I run myself."
+        />
+
+        <div role="tablist" aria-label="Filter projects" className="mb-8 flex flex-wrap gap-2">
+          {tabs.map((name) => (
+            <button
+              key={name}
+              type="button"
+              role="tab"
+              aria-selected={tab === name}
+              onClick={() => setTab(name)}
+              className={`rounded-full border px-4 py-2 text-sm transition-colors ${
+                tab === name
+                  ? "border-accent bg-accent-soft text-accent-strong"
+                  : "border-line text-ink-soft hover:border-accent hover:text-ink"
+              }`}
+            >
+              {name}
+            </button>
+          ))}
         </div>
 
-        <div className="min-w-0 space-y-12">
-          {groups.map((group) => (
-            <div key={group.label}>
-              <h3 className="text-sm text-ink-faint mb-4">{group.label}</h3>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {group.items.map((item) => (
-                  <article key={item.name} className="rounded-sm border border-line p-5">
-                    <p className="font-medium text-ink">
-                      {item.name}
-                      {item.status ? (
-                        <span className="font-normal text-sm text-ink-faint"> ({item.status})</span>
-                      ) : null}
-                    </p>
-                    <p className="mt-2 text-sm text-ink-soft leading-relaxed">{item.body}</p>
-                    <p className="mt-3 font-mono text-xs text-ink-faint">{item.stack}</p>
-                  </article>
-                ))}
-              </div>
-            </div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((item) => (
+            <article key={item.name} className="card card-hover flex flex-col p-6">
+              <p className="text-xs font-mono uppercase tracking-[0.12em] text-ink-faint">{item.group}</p>
+              <h3 className="mt-2 font-display font-semibold text-lg text-ink">{item.name}</h3>
+              {item.status ? <p className="mt-1 text-sm text-accent-strong">{item.status}</p> : null}
+              <p className="mt-3 flex-1 text-sm text-ink-soft leading-relaxed">{item.body}</p>
+              <p className="mt-4 font-mono text-xs text-ink-faint">{item.stack}</p>
+            </article>
           ))}
         </div>
       </div>

@@ -1,14 +1,41 @@
+import Image from "next/image";
+import SectionHeader from "./SectionHeader";
+
+const facts = [
+  { label: "Based in", value: "Lagos, Nigeria (UTC+1)" },
+  { label: "Day job", value: "Systems, DevOps & ERP engineer, ARTEE Group" },
+  { label: "Freelance", value: "Dynamohtech, since 2022" },
+  { label: "Education", value: "B.Eng., FUTA" },
+];
 export default function About() {
   return (
-    <section id="about" className="container-page py-20 md:py-28 border-t border-line">
-      <div className="grid md:grid-cols-[minmax(0,14rem)_1fr] gap-8 md:gap-16">
-        <div>
-          <h2 className="font-display font-semibold text-2xl text-ink md:sticky md:top-24">
-            About
-          </h2>
-        </div>
+    <section id="about" className="section border-t border-line">
+      <div className="container-page">
+        <SectionHeader
+          eyebrow="About"
+          title="A bit about me"
+        />
 
-        <div className="measure space-y-6 text-ink-soft text-lg leading-relaxed">
+        <div className="grid gap-10 lg:grid-cols-[18rem_1fr] lg:gap-16 items-start">
+          <div className="card p-4">
+            <Image
+              src="/profile-photo.jpeg"
+              alt="Emmanuel Adegbaju"
+              width={480}
+              height={480}
+              className="aspect-square w-full rounded-xl object-cover"
+            />
+            <dl className="mt-4 space-y-3 px-1 pb-1 text-sm">
+              {facts.map((fact) => (
+                <div key={fact.label}>
+                  <dt className="text-ink-faint">{fact.label}</dt>
+                  <dd className="text-ink">{fact.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+        <div className="max-w-2xl space-y-6 text-ink-soft text-lg leading-relaxed">
           <p>
             I'm a systems and automation engineer based in Lagos.
             Most of my work starts with the same problem: a team doing by
@@ -34,6 +61,7 @@ export default function About() {
             test against real edge cases, and hand over a system your team
             can keep running.
           </p>
+        </div>
         </div>
       </div>
     </section>

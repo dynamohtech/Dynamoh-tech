@@ -8,7 +8,7 @@ import { SERVICE_OPTIONS } from "@/lib/services";
 const initialState = { status: "idle", message: "" };
 
 const inputClass =
-  "w-full rounded-sm border border-line bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-accent outline-none transition-colors";
+  "w-full rounded-xl border border-line bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-accent outline-none transition-colors";
 
 function Field({ label, name, type = "text", optional = false, autoComplete }) {
   return (
@@ -34,7 +34,7 @@ function SubmitButton() {
     <button
       type="submit"
       disabled={pending}
-      className="inline-flex items-center rounded-sm bg-ink px-6 py-3 text-[0.95rem] font-medium text-paper hover:bg-accent-strong transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+      className="btn-primary disabled:opacity-60 disabled:cursor-not-allowed"
     >
       {pending ? "Sending…" : "Send project details"}
     </button>
@@ -79,7 +79,7 @@ export default function ProjectForm() {
           {SERVICE_OPTIONS.map((option) => (
             <label
               key={option.id}
-              className="flex items-center gap-3 rounded-sm border border-line px-4 py-3 text-sm text-ink-soft has-[:checked]:border-accent has-[:checked]:text-ink has-[:checked]:bg-accent-soft cursor-pointer transition-colors"
+              className="flex items-center gap-3 rounded-xl border border-line px-4 py-3 text-sm text-ink-soft has-[:checked]:border-accent has-[:checked]:text-ink has-[:checked]:bg-accent-soft cursor-pointer transition-colors"
             >
               <input
                 type="checkbox"
@@ -115,7 +115,7 @@ export default function ProjectForm() {
           </p>
         )}
         {state.status === "error" && (
-          <p className="text-sm text-red-700" role="alert">
+          <p className="text-sm text-red-400" role="alert">
             {state.message}
           </p>
         )}
