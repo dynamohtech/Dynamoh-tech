@@ -2,7 +2,7 @@ import SectionHeader from "./SectionHeader";
 const groups = [
   {
     label: "Automation & AI",
-    items: ["n8n", "Make", "Zapier", "OpenAI", "Gemini"],
+    items: ["n8n", "Make", "Zapier", "OpenAI", "Gemini", "Claude API"],
   },
   {
     label: "ERP & data",

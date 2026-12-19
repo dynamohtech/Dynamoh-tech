@@ -37,6 +37,12 @@ const groups = [
         stack: "WordPress · WooCommerce",
       },
       {
+        name: "Telegram community bot",
+        status: "delivered",
+        body: "Listings approved by an admin, then posted automatically.",
+        stack: "n8n · Telegram Bot API",
+      },
+      {
         name: "Web3 presale and staking sites",
         body: "Token presale and staking sites, including ShibaZK.",
         stack: "BNB Smart Chain · Solana",
@@ -60,12 +66,6 @@ const groups = [
         name: "Solana token risk scanner",
         body: "Telegram bot that scores new tokens for scam risk.",
         stack: "Python · Helius · Telegram Bot API",
-      },
-      {
-        name: "Telegram community bot",
-        status: "in progress",
-        body: "Listings approved by an admin, then posted automatically.",
-        stack: "n8n · Telegram Bot API",
       },
     ],
   },
